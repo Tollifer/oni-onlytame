@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included"
+"POT Version: 2.0"
+
+#. OnlyTame.ONLYTAME.INGAME.BUTTON_ACCEPT
+msgctxt "OnlyTame.ONLYTAME.INGAME.BUTTON_ACCEPT"
+msgid "Allow Wild Items"
+msgstr "Разрешить диких"
+
+#. OnlyTame.ONLYTAME.INGAME.BUTTON_REJECT
+msgctxt "OnlyTame.ONLYTAME.INGAME.BUTTON_REJECT"
+msgid "Forbid Wild Items"
+msgstr "Запретить диких"
+
+#. OnlyTame.ONLYTAME.INGAME.BUTTON_TOOLTIP
+msgctxt "OnlyTame.ONLYTAME.INGAME.BUTTON_TOOLTIP"
+msgid "Toggle whether or not this building will accept <style=\"KKeyword\">Wild Critters/Egg</style> for use them"
+msgstr "Выберите, будет ли это строение использовать <style=\"KKeyword\">диких зверьков/яйца</style>"
+
+#. OnlyTame.ONLYTAME.INMENU.CHECKBOX_DISPENSER
+msgctxt "OnlyTame.ONLYTAME.INMENU.CHECKBOX_DISPENSER"
+msgid "Add Filter to Automatic Dispenser"
+msgstr "Добавить фильтр для автоматического распределителя"
+
+#. OnlyTame.ONLYTAME.INMENU.CHECKBOX_DISPENSER_TOOLTIP
+msgctxt "OnlyTame.ONLYTAME.INMENU.CHECKBOX_DISPENSER_TOOLTIP"
+msgid "Add the option to limit to tame only to the automatic dispenser"
+msgstr "Добавляет автоматическому распределителю возможность ограничится только прирученными зверьками/яйцами"
+
+#. OnlyTame.ONLYTAME.INMENU.CHECKBOX_LOADER
+msgctxt "OnlyTame.ONLYTAME.INMENU.CHECKBOX_LOADER"
+msgid "Add Filter to Conveyor Loader"
+msgstr "Добавить фильтр для загрузчика конвейера"
+
+#. OnlyTame.ONLYTAME.INMENU.CHECKBOX_LOADER_TOOLTIP
+msgctxt "OnlyTame.ONLYTAME.INMENU.CHECKBOX_LOADER_TOOLTIP"
+msgid "Add the option to limit to tame only to the conveyor loader"
+msgstr "Добавляет загрузчику конвейера возможность ограничится только прирученными зверьками/яйцами"
+
